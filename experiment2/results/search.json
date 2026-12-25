@@ -1,0 +1,41 @@
+{
+  "Transformer 的核心架构是什么？": [
+    {
+      "path": "papers/1706.03762.pdf",
+      "score": 0.40199190378189087,
+      "page": 2,
+      "snippet": "…Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input and output. The Transformer allows for significantly more parallelization and can reach…"
+    },
+    {
+      "path": "papers/2010.11929.pdf",
+      "score": 0.3877306878566742,
+      "page": 8,
+      "snippet": "…SELF-SUPERVISION Transformers show impressive performance on NLP tasks. However, much of their success stems not only from their excellent scalability but also from large scale self-supervised pre-training (Devlin 8"
+    },
+    {
+      "path": "papers/2212.09748.pdf",
+      "score": 0.3858816921710968,
+      "page": 1,
+      "snippet": "Scalable Diffusion Models with Transformers William Peebles* UC Berkeley Saining Xie New York University Figure 1. Diffusion models with transformer backbones achieve state-of-the-art image quality. We show selected samples from two of our…"
+    }
+  ],
+  "长颈鹿": [
+    {
+      "path": "coco128/images/train2017/000000000136.jpg",
+      "score": 0.13348326086997986
+    },
+    {
+      "path": "coco128/images/train2017/000000000072.jpg",
+      "score": 0.12391062080860138
+    },
+    {
+      "path": "coco128/images/train2017/000000000025.jpg",
+      "score": 0.11564334481954575
+    }
+  ],
+  "实时目标检测 YOLO (files-only)": [
+    "papers/1506.02640.pdf",
+    "papers/2511.16719.pdf",
+    "papers/1703.06870.pdf"
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "dry_run": false,
+  "papers": [
+    {
+      "source": "demo2/batch/1312.5602.pdf",
+      "topic": "RL",
+      "score": 0.88513,
+      "path": "demo2/batch/RL/1312.5602.pdf"
+    },
+    {
+      "source": "demo2/batch/1312.6114.pdf",
+      "topic": "Generative",
+      "score": 0.87837,
+      "path": "demo2/batch/Generative/1312.6114.pdf"
+    },
+    {
+      "source": "demo2/batch/1406.2661.pdf",
+      "topic": "Generative",
+      "score": 0.85919,
+      "path": "demo2/batch/Generative/1406.2661.pdf"
+    },
+    {
+      "source": "demo2/batch/1506.02640.pdf",
+      "topic": "CV",
+      "score": 0.86137,
+      "path": "demo2/batch/CV/1506.02640.pdf"
+    },
+    {
+      "source": "demo2/batch/1512.03385.pdf",
+      "topic": "CV",
+      "score": 0.84814,
+      "path": "demo2/batch/CV/1512.03385.pdf"
+    },
+    {
+      "source": "demo2/batch/1703.06870.pdf",
+      "topic": "CV",
+      "score": 0.85441,
+      "path": "demo2/batch/CV/1703.06870.pdf"
+    },
+    {
+      "source": "demo2/batch/1706.03762.pdf",
+      "topic": "NLP",
+      "score": 0.85698,
+      "path": "demo2/batch/NLP/1706.03762.pdf"
+    },
+    {
+      "source": "demo2/batch/1707.06347.pdf",
+      "topic": "RL",
+      "score": 0.88656,
+      "path": "demo2/batch/RL/1707.06347.pdf"
+    },
+    {
+      "source": "demo2/batch/1801.01290.pdf",
+      "topic": "RL",
+      "score": 0.87954,
+      "path": "demo2/batch/RL/1801.01290.pdf"
+    },
+    {
+      "source": "demo2/batch/1803.10122.pdf",
+      "topic": "Generative",
+      "score": 0.87641,
+      "path": "demo2/batch/Generative/1803.10122.pdf"
+    },
+    {
+      "source": "demo2/batch/1810.04805.pdf",
+      "topic": "NLP",
+      "score": 0.84081,
+      "path": "demo2/batch/NLP/1810.04805.pdf"
+    },
+    {
+      "source": "demo2/batch/1908.10084.pdf",
+      "topic": "NLP",
+      "score": 0.84756,
+      "path": "demo2/batch/NLP/1908.10084.pdf"
+    },
+    {
+      "source": "demo2/batch/2004.04906.pdf",
+      "topic": "NLP",
+      "score": 0.8264,
+      "path": "demo2/batch/NLP/2004.04906.pdf"
+    },
+    {
+      "source": "demo2/batch/2005.11401.pdf",
+      "topic": "NLP",
+      "score": 0.87581,
+      "path": "demo2/batch/NLP/2005.11401.pdf"
+    },
+    {
+      "source": "demo2/batch/2005.12872.pdf",
+      "topic": "CV",
+      "score": 0.83941,
+      "path": "demo2/batch/CV/2005.12872.pdf"
+    },
+    {
+      "source": "demo2/batch/2005.14165.pdf",
+      "topic": "NLP",
+      "score": 0.88023,
+      "path": "demo2/batch/NLP/2005.14165.pdf"
+    },
+    {
+      "source": "demo2/batch/2006.11239.pdf",
+      "topic": "Generative",
+      "score": 0.90404,
+      "path": "demo2/batch/Generative/2006.11239.pdf"
+    },
+    {
+      "source": "demo2/batch/2010.02502.pdf",
+      "topic": "Generative",
+      "score": 0.87521,
+      "path": "demo2/batch/Generative/2010.02502.pdf"
+    },
+    {
+      "source": "demo2/batch/2010.11929.pdf",
+      "topic": "CV",
+      "score": 0.86204,
+      "path": "demo2/batch/CV/2010.11929.pdf"
+    },
+    {
+      "source": "demo2/batch/2103.00020.pdf",
+      "topic": "Multimodal",
+      "score": 0.87657,
+      "path": "demo2/batch/Multimodal/2103.00020.pdf"
+    },
+    {
+      "source": "demo2/batch/2111.06377.pdf",
+      "topic": "Multimodal",
+      "score": 0.85323,
+      "path": "demo2/batch/Multimodal/2111.06377.pdf"
+    },
+    {
+      "source": "demo2/batch/2112.10752.pdf",
+      "topic": "Generative",
+      "score": 0.88225,
+      "path": "demo2/batch/Generative/2112.10752.pdf"
+    },
+    {
+      "source": "demo2/batch/2201.12086.pdf",
+      "topic": "Multimodal",
+      "score": 0.88394,
+      "path": "demo2/batch/Multimodal/2201.12086.pdf"
+    },
+    {
+      "source": "demo2/batch/2204.14198.pdf",
+      "topic": "Multimodal",
+      "score": 0.88785,
+      "path": "demo2/batch/Multimodal/2204.14198.pdf"
+    },
+    {
+      "source": "demo2/batch/2209.03003.pdf",
+      "topic": "Generative",
+      "score": 0.83262,
+      "path": "demo2/batch/Generative/2209.03003.pdf"
+    },
+    {
+      "source": "demo2/batch/2210.02747.pdf",
+      "topic": "Generative",
+      "score": 0.84864,
+      "path": "demo2/batch/Generative/2210.02747.pdf"
+    },
+    {
+      "source": "demo2/batch/2212.09748.pdf",
+      "topic": "Generative",
+      "score": 0.86394,
+      "path": "demo2/batch/Generative/2212.09748.pdf"
+    },
+    {
+      "source": "demo2/batch/2301.12597.pdf",
+      "topic": "Multimodal",
+      "score": 0.86237,
+      "path": "demo2/batch/Multimodal/2301.12597.pdf"
+    },
+    {
+      "source": "demo2/batch/2303.08774.pdf",
+      "topic": "Multimodal",
+      "score": 0.84896,
+      "path": "demo2/batch/Multimodal/2303.08774.pdf"
+    },
+    {
+      "source": "demo2/batch/2303.15343.pdf",
+      "topic": "Multimodal",
+      "score": 0.84322,
+      "path": "demo2/batch/Multimodal/2303.15343.pdf"
+    },
+    {
+      "source": "demo2/batch/2304.02643.pdf",
+      "topic": "CV",
+      "score": 0.85314,
+      "path": "demo2/batch/CV/2304.02643.pdf"
+    },
+    {
+      "source": "demo2/batch/2304.07193.pdf",
+      "topic": "Multimodal",
+      "score": 0.86853,
+      "path": "demo2/batch/Multimodal/2304.07193.pdf"
+    },
+    {
+      "source": "demo2/batch/2304.08485.pdf",
+      "topic": "Multimodal",
+      "score": 0.89343,
+      "path": "demo2/batch/Multimodal/2304.08485.pdf"
+    },
+    {
+      "source": "demo2/batch/2307.15818.pdf",
+      "topic": "Robotics",
+      "score": 0.87279,
+      "path": "demo2/batch/Robotics/2307.15818.pdf"
+    },
+    {
+      "source": "demo2/batch/2311.06242.pdf",
+      "topic": "Multimodal",
+      "score": 0.87883,
+      "path": "demo2/batch/Multimodal/2311.06242.pdf"
+    },
+    {
+      "source": "demo2/batch/2406.09246.pdf",
+      "topic": "Robotics",
+      "score": 0.87261,
+      "path": "demo2/batch/Robotics/2406.09246.pdf"
+    },
+    {
+      "source": "demo2/batch/2407.21783.pdf",
+      "topic": "NLP",
+      "score": 0.86025,
+      "path": "demo2/batch/NLP/2407.21783.pdf"
+    },
+    {
+      "source": "demo2/batch/2410.24164.pdf",
+      "topic": "Robotics",
+      "score": 0.86311,
+      "path": "demo2/batch/Robotics/2410.24164.pdf"
+    },
+    {
+      "source": "demo2/batch/2501.12948.pdf",
+      "topic": "RL",
+      "score": 0.86195,
+      "path": "demo2/batch/RL/2501.12948.pdf"
+    },
+    {
+      "source": "demo2/batch/2502.14786.pdf",
+      "topic": "Multimodal",
+      "score": 0.87642,
+      "path": "demo2/batch/Multimodal/2502.14786.pdf"
+    },
+    {
+      "source": "demo2/batch/2503.20314.pdf",
+      "topic": "Generative",
+      "score": 0.88903,
+      "path": "demo2/batch/Generative/2503.20314.pdf"
+    },
+    {
+      "source": "demo2/batch/2505.09388.pdf",
+      "topic": "Multimodal",
+      "score": 0.85288,
+      "path": "demo2/batch/Multimodal/2505.09388.pdf"
+    },
+    {
+      "source": "demo2/batch/2506.09985.pdf",
+      "topic": "Generative",
+      "score": 0.85884,
+      "path": "demo2/batch/Generative/2506.09985.pdf"
+    },
+    {
+      "source": "demo2/batch/2508.10104.pdf",
+      "topic": "Generative",
+      "score": 0.86353,
+      "path": "demo2/batch/Generative/2508.10104.pdf"
+    },
+    {
+      "source": "demo2/batch/2511.16719.pdf",
+      "topic": "CV",
+      "score": 0.85467,
+      "path": "demo2/batch/CV/2511.16719.pdf"
+    },
+    {
+      "source": "demo2/batch/2511.21631.pdf",
+      "topic": "Multimodal",
+      "score": 0.87957,
+      "path": "demo2/batch/Multimodal/2511.21631.pdf"
+    },
+    {
+      "source": "demo2/batch/2603.14482.pdf",
+      "topic": "Multimodal",
+      "score": 0.85974,
+      "path": "demo2/batch/Multimodal/2603.14482.pdf"
+    },
+    {
+      "source": "demo2/batch/2605.30280.pdf",
+      "topic": "Robotics",
+      "score": 0.89582,
+      "path": "demo2/batch/Robotics/2605.30280.pdf"
+    },
+    {
+      "source": "demo2/batch/2606.19348.pdf",
+      "topic": "NLP",
+      "score": 0.84143,
+      "path": "demo2/batch/NLP/2606.19348.pdf"
+    },
+    {
+      "source": "demo2/batch/2607.19064.pdf",
+      "topic": "Generative",
+      "score": 0.85138,
+      "path": "demo2/batch/Generative/2607.19064.pdf"
+    }
+  ],
+  "errors": []
+}

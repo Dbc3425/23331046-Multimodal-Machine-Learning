@@ -1,0 +1,12 @@
+{
+  "model": "google/siglip2-base-patch16-224",
+  "images": 441,
+  "classes": 97,
+  "selected": 50,
+  "individual_disagreements": 58,
+  "last_selected_margin": 0.06982412934303284,
+  "next_margin": 0.03171677887439728,
+  "group_disagreements": 50,
+  "overlap_with_group": 50,
+  "same_correction": 50
+}

@@ -1,0 +1,13 @@
+test_add_and_relocate (tests.test_coursework.LibraryTest) ... ok
+test_broken_and_scanned_pdf (tests.test_coursework.LibraryTest) ... ok
+test_dry_run_collision_and_repeat (tests.test_coursework.LibraryTest) ... ok
+test_image_and_html (tests.test_coursework.LibraryTest) ... ok
+test_incremental_and_deduplication (tests.test_coursework.LibraryTest) ... ok
+test_topics (tests.test_coursework.LibraryTest) ... ok
+test_deliverable (tests.test_coursework.OutputTest) ... ok
+test_ranking (tests.test_coursework.OutputTest) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.137s
+
+OK

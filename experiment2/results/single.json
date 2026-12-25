@@ -1,0 +1,12 @@
+{
+  "dry_run": false,
+  "papers": [
+    {
+      "source": "demo2/single/1706.03762.pdf",
+      "topic": "NLP",
+      "score": 0.85698,
+      "path": "demo2/single/NLP/1706.03762.pdf"
+    }
+  ],
+  "errors": []
+}
